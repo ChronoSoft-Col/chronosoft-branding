@@ -17,6 +17,9 @@ Ideales para web moderna, impresión de gran formato y edición en Illustrator/F
 - `chronosoft-horizontal-light.svg` / `chronosoft-horizontal-dark.svg` — Logo largo horizontal (`2400×680`).
 - `chronosoft-horizontal-bicolor-light.svg` / `chronosoft-horizontal-bicolor-dark.svg` — Logo largo horizontal bicolor (`2400×680`).
 - `chronosoft-avatar-dark.svg` — Avatar app icon vectorial (`1024×1024`).
+- **`brutalist/` — Variante Swiss Neo-Brutalist Editorial:**
+  - `svg/brutalist/chronosoft-brutalist-icon-light.svg` / `dark.svg` — Isotipo CS con contorno grueso, bloques sólidos (International Orange `#FF4D00` + Cobalt Blueprint `#0047D6`) y sombra dura desplazada.
+  - `svg/brutalist/chronosoft-brutalist-horizontal-light.svg` / `dark.svg` — Lockup horizontal editorial (`2480×720`) para portafolios y piezas brutalistas.
 
 ### 2. [`png/`](./png/) — PNG Transparentes (Renderizados con Supersampling 4x)
 - **Vertical / Apilado (`2263×1321`)**:
